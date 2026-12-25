@@ -1,16 +1,16 @@
 [
   {
-    "datetime": 1797869800,
+    "datetime": 1798212046,
     "type": "UNOFFICIAL",
     "version": "24.0",
     "files": [
       {
-        "filename": "lineage-24.0-20261221-UNOFFICIAL-cityman.zip",
+        "filename": "lineage-24.0-20261225-UNOFFICIAL-cityman_mainline.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "31efdd954264907c9bf427c46506de138da02c534892eec74dedaed0364b2280",
-        "size": 1110024773,
-        "url": "https://github.com/giannoccarol/android_device_msft_cityman/releases/download/lineage-24.0-20261221-cityman/lineage-24.0-20261221-UNOFFICIAL-cityman.zip"
+        "sha256": "9c87651870d7ebf63aeeab3c57cd82cded41ee7849a108691cb618ad95b6dd06",
+        "size": 1209145852,
+        "url": "https://github.com/giannoccarol/android_device_msft_cityman_mainline/releases/download/lineage-24.0-20261225-cityman-mainline/lineage-24.0-20261225-UNOFFICIAL-cityman_mainline.zip"
       }
     ]
   }
